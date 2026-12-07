@@ -1,0 +1,11 @@
+<datos>
+  <numero>64</numero>
+  <arreglo>344</arreglo>
+  <arreglo>53</arreglo>
+  <arreglo>2</arreglo>
+  <persona><nombre>Juan</nombre><edad>45</edad></persona>
+  <grupo><nombre>Maria</nombre><edad>34</edad></grupo>
+  <grupo><nombre>Oscar</nombre><edad>54</edad></grupo>
+  <pila><nombre>Leo</nombre><edad>32</edad></pila>
+  <pila><nombre>Kevin</nombre><edad>67</edad></pila>
+</datos>

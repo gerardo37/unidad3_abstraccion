@@ -1,0 +1,7 @@
+Numero: 567
+Arreglo: 34 56 23
+Persona: Alfredo 45
+Grupo: Jake 65
+Grupo: Logan 45
+Pila: Ian 23
+Pila: Pablo 45

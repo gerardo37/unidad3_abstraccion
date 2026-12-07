@@ -1,0 +1,13 @@
+{
+  "numero": 73,
+  "arreglo": [37, 7, 777],
+  "persona": {"nombre": "Hugo", "edad": 45},
+  "grupo": [
+    {"nombre": "Oscar", "edad": 34},
+    {"nombre": "Annel", "edad": 45}
+  ],
+  "pila": [
+    {"nombre": "Ulises", "edad": 43},
+    {"nombre": "Joanna", "edad": 32}
+  ]
+}
