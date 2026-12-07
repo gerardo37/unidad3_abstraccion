@@ -1,0 +1,7 @@
+D F a 3
+F A b 1
+A B c 5
+B B loop  4
+C E f 2
+F E n 10
+C C x 5
